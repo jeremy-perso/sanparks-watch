@@ -1,0 +1,10 @@
+utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,prediction_common,prediction_class,prediction_score,n_detections,md_bw_blocks,md_bh_blocks,md_cx,md_cy,model_version,path
+2026-11-29 10:12:04,2026-11-29 12:12:04,satara,day,433,frames,4305,0.0101,0,0.3,,,,1,1.9,1.0,0.574,0.463,4.0.3a,frames/satara/20261129/101204_p433_blob4305_f0.83.jpg
+2026-11-29 10:16:10,2026-11-29 12:16:10,satara,day,429,hits,106,0.0,0,0.3,,,,0,,,,,4.0.3a,hits/satara/20261129/101610_p429_blob106.jpg
+2026-11-29 10:17:10,2026-11-29 12:17:10,satara,day,417,hits,239,0.0515,0,0.3,,,,2,1.9,0.9,0.711,0.429,4.0.3a,hits/satara/20261129/101710_p417_blob239.jpg
+2026-11-29 10:17:57,2026-11-29 12:17:57,satara,day,407,hits,305,0.0,0,0.3,,,,0,,,,,4.0.3a,hits/satara/20261129/101757_p407_blob305.jpg
+2026-11-29 10:18:09,2026-11-29 12:18:09,satara,day,407,hits,182,0.0,0,0.3,,,,0,,,,,4.0.3a,hits/satara/20261129/101809_p407_blob182.jpg
+2026-11-29 10:18:56,2026-11-29 12:18:56,satara,day,410,hits,291,0.0774,0,0.3,,,,4,2.1,1.4,0.045,0.605,4.0.3a,hits/satara/20261129/101856_p410_blob291.jpg
+2026-11-29 10:19:12,2026-11-29 12:19:12,satara,day,429,hits,144,0.0,0,0.3,,,,0,,,,,4.0.3a,hits/satara/20261129/101912_p429_blob144.jpg
+2026-11-29 10:20:03,2026-11-29 12:20:03,satara,day,417,hits,204,0.1405,0,0.3,,,,3,1.8,3.1,0.479,0.358,4.0.3a,hits/satara/20261129/102003_p417_blob204.jpg
+2026-11-29 10:20:15,2026-11-29 12:20:15,satara,day,417,hits,166,0.134,0,0.3,,,,7,1.7,1.9,0.478,0.367,4.0.3a,hits/satara/20261129/102015_p417_blob166.jpg
