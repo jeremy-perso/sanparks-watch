@@ -1,0 +1,5 @@
+utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,prediction_common,prediction_class,prediction_score,n_detections,md_bw_blocks,md_bh_blocks,md_cx,md_cy,model_version,path
+2026-12-01 11:39:21,2026-12-01 13:39:21,nossob,day,709,frames,1667,0.3701,1,0.3,,,,3,12.9,3.5,0.067,0.396,4.0.3a,frames/nossob/20261201/113921_p709_blob1667_f0.39.jpg
+2026-12-01 11:40:59,2026-12-01 13:40:59,nossob,day,653,hits,459,0.6699,1,0.3,,,,10,2.4,3.2,0.761,0.349,4.0.3a,hits/nossob/20261201/114059_p653_blob459.jpg
+2026-12-01 11:41:11,2026-12-01 13:41:11,nossob,day,653,hits,340,0.7789,1,0.3,,,,4,1.9,3.8,0.762,0.347,4.0.3a,hits/nossob/20261201/114111_p653_blob340.jpg
+2026-12-01 11:42:00,2026-12-01 13:42:00,nossob,day,347,hits,267,0.5998,1,0.3,,,,8,12.5,3.4,0.591,0.401,4.0.3a,hits/nossob/20261201/114200_p347_blob267.jpg
