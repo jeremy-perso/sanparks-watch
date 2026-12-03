@@ -1,0 +1,2 @@
+utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,prediction_common,prediction_class,prediction_score,n_detections,md_bw_blocks,md_bh_blocks,md_cx,md_cy,model_version,path
+2026-12-02 09:32:54,2026-12-02 11:32:54,talamati,day,4948,frames,1931,0.3227,1,0.3,,,,5,2.8,1.8,0.548,0.631,4.0.3a,frames/talamati/20261202/093254_p4948_blob1931_f0.37.jpg

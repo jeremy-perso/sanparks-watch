@@ -1,0 +1,2 @@
+utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,prediction_common,prediction_class,prediction_score,n_detections,md_bw_blocks,md_bh_blocks,md_cx,md_cy,model_version,path
+2026-12-02 09:30:08,2026-12-02 11:30:08,satara,day,434,frames,3837,0.2813,0,0.3,,,,8,4.8,2.3,0.701,0.538,4.0.3a,frames/satara/20261202/093008_p434_blob3837_f0.74.jpg

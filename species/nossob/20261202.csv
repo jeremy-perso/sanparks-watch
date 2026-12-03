@@ -1,0 +1,2 @@
+utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,prediction_common,prediction_class,prediction_score,n_detections,md_bw_blocks,md_bh_blocks,md_cx,md_cy,model_version,path
+2026-12-02 09:32:15,2026-12-02 11:32:15,nossob,day,347,frames,948,0.5594,1,0.3,,,,7,2.2,4.1,0.988,0.265,4.0.3a,frames/nossob/20261202/093215_p347_blob0948_f0.41.jpg
