@@ -60,6 +60,12 @@ on:
     # union of both logs, 31 Aug 17:00 to 1 Sep 09:27 local, 67 run windows in
     # 16h27m, one every 14.7 minutes. Two thirds of the scheduled events are
     # dropped. RUNTIME is the lever, not the cron. See below.
+    #
+    # 9 DEC 2026: THE CRON IS NOW A SAFETY NET, NOT THE SCHEDULER. From 29 Sep
+    # 16:19 UTC GitHub started this workflow only 2 to 6 times a day (Actions
+    # API, runs #2474 to #2768), against about 80 a day before. watch.yml was
+    # unchanged. Nossob was watched 31 hours in the 71 days after. Each run now
+    # starts the next one itself: see "Start the next run" at the end of the job.
     - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
@@ -80,6 +86,11 @@ on:
 
 permissions:
   contents: write
+  # Added 9 Dec 2026 for "Start the next run". GITHUB_TOKEN-triggered
+  # workflow_dispatch events DO create runs (GitHub docs, "GITHUB_TOKEN":
+  # "workflow_dispatch and repository_dispatch events always create workflow
+  # runs"), so no personal access token is needed. state.md said otherwise.
+  actions: write
 
 concurrency:
   group: sanparks-watch
@@ -111,7 +122,24 @@ jobs:
       - name: Record job start
         run: echo "JOB_T0=$(date +%s)" >> "$GITHUB_ENV"
 
+      # SPARSE, BLOB-LESS CHECKOUT, 9 DEC 2026. The tree had grown to 3.2 GB
+      # of JPEG (hits 2.3 GB, frames 0.9 GB) and checkout took 148 to 165 s of
+      # every run on 7 to 9 Dec, against 27 s on 18 Sep. watch.py reads only
+      # the code and today's logs/<cam>/ CSV; it never reads hits/ or frames/.
+      # So fetch no blobs up front (filter) and materialise only logs, tools
+      # and .github plus the root files (cone mode always includes the root).
+      # New JPEGs are still written to hits/ and frames/ and committed: the
+      # commit step uses `git add --sparse`. Tested 9 Dec 2026 on a local bare
+      # repo with filtering enabled, a concurrent push to the same day's log
+      # and new hits on both sides: both sets of rows and JPEGs land, union
+      # merge holds, and the run's .git stays under 400 KB through the rebase.
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            logs
+            tools
+            .github
 
       - uses: actions/setup-python@v5
         with:
@@ -258,7 +286,14 @@ jobs:
         run: |
           git config user.name  "sanparks-watch"
           git config user.email "actions@github.com"
-          git add -A logs frames hits 2>/dev/null || true
+          # Only paths that exist. In a sparse checkout frames/ or hits/ is
+          # absent when this run archived nothing there, and `git add` on a
+          # missing pathspec fails the WHOLE add, which `|| true` used to hide:
+          # nothing staged, exit 0, the run's rows lost. Found in the 9 Dec test.
+          set --
+          for d in logs frames hits; do if [ -e "$d" ]; then set -- "$@" "$d"; fi; done
+          [ "$#" -gt 0 ] || exit 0
+          git add --sparse -A -- "$@"
           git diff --cached --quiet && exit 0
           git commit -m "watch $(date -u +'%F %T')"
           for i in 1 2 3; do
@@ -268,3 +303,27 @@ jobs:
           done
           echo "::error::push failed after 3 attempts; this run's logs, frames and hits are lost"
           exit 1
+
+      # SELF-DISPATCH, 9 DEC 2026. Open item 9 of state.md, built because the
+      # cron stopped being honoured (see the schedule block at the top).
+      # Runs even if watch.py or the commit failed, so one bad run cannot
+      # break the chain. `concurrency` holds one waiting run, so the chain
+      # cannot multiply: a cron event arriving while a dispatched run waits
+      # replaces it, and that run dispatches the next in turn. If a run dies
+      # before this step, the cron restarts the chain at its next firing.
+      #
+      # KILL SWITCH: set the repository variable SELF_DISPATCH to 0
+      # (Settings > Secrets and variables > Actions > Variables). The chain
+      # stops after the run in progress; the cron carries on as before.
+      #
+      # COST, SAID PLAINLY: this restores September's request volume, about
+      # 80 runs a day, against a Cloudflare host that refused 40 to 100% of
+      # Nossob requests on many days since 26 Oct at a twentieth of it.
+      # Watch logs/http/ for the refusal rate in the first days.
+      - name: Start the next run
+        if: always() && vars.SELF_DISPATCH != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" \
+            || echo "::warning::self-dispatch failed; the cron will restart the chain"
