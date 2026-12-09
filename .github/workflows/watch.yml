@@ -321,7 +321,11 @@ jobs:
       # Nossob requests on many days since 26 Oct at a twentieth of it.
       # Watch logs/http/ for the refusal rate in the first days.
       - name: Start the next run
-        if: always() && vars.SELF_DISPATCH != '0'
+        # format() makes an unset variable the string '' rather than null. With
+        # a bare `vars.SELF_DISPATCH != '0'` an unset variable is null, null and
+        # '0' both coerce to the number 0, and the step was skipped: run #2769,
+        # 9 Dec 2026, the first run of this change.
+        if: always() && format('{0}', vars.SELF_DISPATCH) != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
