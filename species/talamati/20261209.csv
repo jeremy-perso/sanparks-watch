@@ -1,0 +1,14 @@
+utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,prediction_common,prediction_class,prediction_score,n_detections,md_bw_blocks,md_bh_blocks,md_cx,md_cy,model_version,path
+2026-12-09 19:30:54,2026-12-09 21:30:54,talamati,night,4659,frames,166,0.0,0,0.15,blank,,0.9865,0,,,,,4.0.3a,frames/talamati/20261209/193054_p4659_blob0166_f0.66.jpg
+2026-12-09 20:41:16,2026-12-09 22:41:16,talamati,night,4968,frames,36,0.0,0,0.15,blank,,0.9923,0,,,,,4.0.3a,frames/talamati/20261209/204116_p4968_blob0036_f0.64.jpg
+2026-12-09 20:54:05,2026-12-09 22:54:05,talamati,night,4561,frames,110,0.0106,0,0.15,blank,,0.9998,2,1.0,1.0,0.562,0.402,4.0.3a,frames/talamati/20261209/205405_p4561_blob0110_f0.38.jpg
+2026-12-09 20:58:58,2026-12-09 22:58:58,talamati,night,4561,frames,61,0.3651,1,0.15,blank,,0.9978,11,1.1,0.9,0.497,0.391,4.0.3a,frames/talamati/20261209/205858_p4561_blob0061_f0.35.jpg
+2026-12-09 21:10:58,2026-12-09 23:10:58,talamati,night,5145,frames,16,0.8146,1,0.15,african elephant,mammalia,0.8957,5,13.1,9.9,0.763,0.519,4.0.3a,frames/talamati/20261209/211058_p5145_blob0016_f0.57.jpg
+2026-12-09 21:27:05,2026-12-09 23:27:05,talamati,night,5144,frames,186,0.0522,0,0.15,blank,,0.8519,1,9.8,7.1,0.539,0.499,4.0.3a,frames/talamati/20261209/212705_p5144_blob0186_f0.65.jpg
+2026-12-09 21:52:49,2026-12-09 23:52:49,talamati,night,4967,frames,40,0.0,0,0.15,blank,,0.999,0,,,,,4.0.3a,frames/talamati/20261209/215249_p4967_blob0040_f0.21.jpg
+2026-12-09 22:01:03,2026-12-10 00:01:03,talamati,night,5144,frames,13,0.0,0,0.15,blank,,0.9996,0,,,,,4.0.3a,frames/talamati/20261209/220103_p5144_blob0013_f0.46.jpg
+2026-12-09 22:17:11,2026-12-10 00:17:11,talamati,night,4967,frames,17,0.0,0,0.15,blank,,0.9992,0,,,,,4.0.3a,frames/talamati/20261209/221711_p4967_blob0017_f0.47.jpg
+2026-12-09 22:31:59,2026-12-10 00:31:59,talamati,night,4967,frames,5,0.0,0,0.15,blank,,0.9984,0,,,,,4.0.3a,frames/talamati/20261209/223159_p4967_blob0005_f1.00.jpg
+2026-12-09 22:46:04,2026-12-10 00:46:04,talamati,night,4967,frames,4,0.0,0,0.15,blank,,0.9991,0,,,,,4.0.3a,frames/talamati/20261209/224604_p4967_blob0004_f0.67.jpg
+2026-12-09 23:00:47,2026-12-10 01:00:47,talamati,night,4967,frames,14,0.0,0,0.15,blank,,0.9989,0,,,,,4.0.3a,frames/talamati/20261209/230047_p4967_blob0014_f0.50.jpg
+2026-12-09 23:25:24,2026-12-10 01:25:24,talamati,night,4967,frames,13,0.0,0,0.15,blank,,0.998,0,,,,,4.0.3a,frames/talamati/20261209/232524_p4967_blob0013_f0.43.jpg
