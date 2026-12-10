@@ -1,1 +1,6 @@
-speciesnet
+# PINNED 10 DEC 2026. speciesnet 5.0.6 (PyPI, 16 Oct 2026 16:49 UTC) moved the
+# ensemble label from the top-level "prediction" key into each detection's
+# "processed_classification", so tools/identify.py wrote empty labels from the
+# run of 17 Oct onward. 5.0.6 also crops one image per box. 5.0.5 is the version
+# every stage 2 measurement in state.md was made on. Unpin only with a re-measure.
+speciesnet==5.0.5
