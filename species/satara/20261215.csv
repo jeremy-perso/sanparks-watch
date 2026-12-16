@@ -181,3 +181,5 @@ utc,sast,cam,mode,preset,source,logged_blob,md_animal_conf,keep,keep_conf,predic
 2026-12-15 21:00:02,2026-12-15 23:00:02,satara,night,446,frames,1,0.0,0,0.15,blank,,0.9765,0,,,,,4.0.3a,frames/satara/20261215/210002_p446_blob0001_f1.00.jpg
 2026-12-15 21:26:38,2026-12-15 23:26:38,satara,night,450,frames,457,0.0,0,0.15,blank,,0.9972,0,,,,,4.0.3a,frames/satara/20261215/212638_p450_blob0457_f0.36.jpg
 2026-12-15 21:49:26,2026-12-15 23:49:26,satara,night,447,frames,1,0.0101,0,0.15,blank,,0.9996,1,1.5,1.1,0.378,0.298,4.0.3a,frames/satara/20261215/214926_p447_blob0001_f1.00.jpg
+2026-12-15 22:37:52,2026-12-16 00:37:52,satara,night,453,frames,626,0.0,0,0.15,blank,,0.9987,0,,,,,4.0.3a,frames/satara/20261215/223752_p453_blob0626_f0.50.jpg
+2026-12-15 23:30:50,2026-12-16 01:30:50,satara,night,500,frames,309,0.0203,0,0.15,blank,,0.9968,1,4.3,2.0,0.592,0.457,4.0.3a,frames/satara/20261215/233050_p500_blob0309_f0.18.jpg
