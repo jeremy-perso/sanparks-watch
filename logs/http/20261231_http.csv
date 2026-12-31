@@ -89,3 +89,6 @@ utc,cam,nreq,n403,nok,ncool,nsess,frames,hits,window_s,poll,session,impersonate
 2026-12-31 06:10:20,nossob,38,38,0,7,30,0,0,731,10,1,chrome
 2026-12-31 06:10:20,talamati,38,38,0,7,30,0,0,731,10,1,chrome
 2026-12-31 06:10:20,satara,38,38,0,7,30,0,0,731,10,1,chrome
+2026-12-31 06:23:12,nossob,53,10,43,2,9,17,4,721,10,1,chrome
+2026-12-31 06:23:12,talamati,62,31,31,3,6,15,9,721,10,1,chrome
+2026-12-31 06:23:12,satara,37,36,1,7,25,1,0,721,10,1,chrome
